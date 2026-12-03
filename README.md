@@ -8,7 +8,7 @@ years after Sony shut its servers down.
 
 ![The "Kitty Got Wet" trophy, earned in an online match through these servers](docs/media/kitty-got-wet.png)
 
-**Video:** VIDEO_LINK
+**Video and discussion:** [the r/vita3k post](https://www.reddit.com/r/vita3k/comments/1yc0txk/uncharted_fight_for_fortunes_online_multiplayer/)
 
 ## Status
 
