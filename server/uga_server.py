@@ -12,7 +12,7 @@ Players are identified per game by the secret each client generates (game id and
 by the client), and per console by the X-Vita-Npid header that the Vita3K fork adds.
 
 Usage: python uga_server.py [--host 127.0.0.1] [--port 31380] [--log uga_traffic.jsonl]
-                            [--state uga_state.json] [--patcher-dir DIR] [-v]
+                            [--state games.json] [--patcher-dir DIR] [-v]
 """
 
 import argparse

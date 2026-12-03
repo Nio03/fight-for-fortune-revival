@@ -1,8 +1,9 @@
 # Local Vita3K instances made by tools/setup_instances.ps1 (savedata, trophies, user names)
 instances/
-# Traffic captures and saved games (they hold online IDs)
+# Traffic captures and saved games (they hold online IDs). The state file is whatever --state names;
+# the docs use games.json, and the server writes <file>.tmp before replacing it.
 *.jsonl
 games.json
-uga_state.json
+*.tmp
 __pycache__/
 *.pyc

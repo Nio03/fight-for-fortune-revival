@@ -1,5 +1,8 @@
 # Fight for Fortune Revival
 
+[![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+
 Online multiplayer for **Uncharted: Fight for Fortune** (PS Vita) on the Vita3K emulator, seven
 years after Sony shut its servers down.
 
