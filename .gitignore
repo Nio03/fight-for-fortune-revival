@@ -1,0 +1,8 @@
+# Local Vita3K instances made by tools/setup_instances.ps1 (savedata, trophies, user names)
+instances/
+# Traffic captures and saved games (they hold online IDs)
+*.jsonl
+games.json
+uga_state.json
+__pycache__/
+*.pyc
